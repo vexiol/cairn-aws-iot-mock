@@ -1,0 +1,783 @@
+{
+  "generated_at_utc": "2026-12-01T08:17:41.783623+00:00",
+  "mode": "live_tf_state",
+  "terraform_resource_count": 110,
+  "cairn_canonical_resource_count": 110,
+  "mapping_release_version": "2026.11.2",
+  "pattern_id": "event-driven",
+  "target_model_content_hash": "a548577460ecdb1bc7d36db364bcdc1248a8ae85f2c52d890940b748b31a61f6",
+  "resolved_count": 8,
+  "unresolved_count": 102,
+  "comparison": [
+    {
+      "terraform_address": "module.storage.aws_dynamodb_table.telemetry",
+      "aws_service": "dynamodb",
+      "cairn_design_status": "RESOLVED",
+      "gcp_target": "bigtable",
+      "unresolved_reason": null
+    },
+    {
+      "terraform_address": "module.api.aws_instance.api",
+      "aws_service": "ec2",
+      "cairn_design_status": "RESOLVED",
+      "gcp_target": "compute-engine",
+      "unresolved_reason": null
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[0]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[1]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[2]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[3]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[4]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[5]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[6]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[7]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[8]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[9]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[10]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[11]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[12]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[13]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[14]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[15]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[16]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[17]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[18]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[19]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[20]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[21]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[22]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[23]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[24]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[25]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[26]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[27]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[28]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[29]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[30]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[31]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[32]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[33]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[34]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[35]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[36]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[37]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[38]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[39]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[40]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[41]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[42]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[43]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[44]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[45]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[46]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[47]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[48]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[49]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[50]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[51]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[52]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[53]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[54]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[55]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[56]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[57]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[58]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[59]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[60]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[61]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[62]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[63]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[64]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[65]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[66]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[67]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[68]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[69]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[70]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[71]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[72]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[73]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[74]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[75]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[76]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[77]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[78]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[79]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[80]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[81]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[82]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[83]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[84]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[85]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[86]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[87]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[88]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[89]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[90]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[91]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[92]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[93]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[94]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[95]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[96]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[97]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[98]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_thing.sensor[99]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_topic_rule.alerts_to_sqs",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.iot.aws_iot_topic_rule.telemetry_to_sqs[0]",
+      "aws_service": "iot-core",
+      "cairn_design_status": "UNRESOLVED",
+      "gcp_target": null,
+      "unresolved_reason": "no mapping from aws:iot-core to gcp in release 2026.11.2"
+    },
+    {
+      "terraform_address": "module.processing.aws_lambda_function.processor",
+      "aws_service": "lambda",
+      "cairn_design_status": "RESOLVED",
+      "gcp_target": "cloud-functions",
+      "unresolved_reason": null
+    },
+    {
+      "terraform_address": "module.storage.aws_db_instance.metadata",
+      "aws_service": "rds",
+      "cairn_design_status": "RESOLVED",
+      "gcp_target": "cloud-sql",
+      "unresolved_reason": null
+    },
+    {
+      "terraform_address": "module.storage.aws_s3_bucket.artifacts",
+      "aws_service": "s3",
+      "cairn_design_status": "RESOLVED",
+      "gcp_target": "cloud-storage",
+      "unresolved_reason": null
+    },
+    {
+      "terraform_address": "module.streaming.aws_sqs_queue.alerts",
+      "aws_service": "sqs",
+      "cairn_design_status": "RESOLVED",
+      "gcp_target": "pubsub",
+      "unresolved_reason": null
+    },
+    {
+      "terraform_address": "module.streaming.aws_sqs_queue.alerts_dlq",
+      "aws_service": "sqs",
+      "cairn_design_status": "RESOLVED",
+      "gcp_target": "pubsub",
+      "unresolved_reason": null
+    },
+    {
+      "terraform_address": "module.streaming.aws_sqs_queue.telemetry",
+      "aws_service": "sqs",
+      "cairn_design_status": "RESOLVED",
+      "gcp_target": "pubsub",
+      "unresolved_reason": null
+    }
+  ]
+}

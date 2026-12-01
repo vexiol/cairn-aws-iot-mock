@@ -1,0 +1,46 @@
+{
+  "generated_at_utc": "2026-12-01T08:54:25.319458+00:00",
+  "overall_status": "PASS",
+  "checks": [
+    {
+      "store": "device_telemetry (DynamoDB vs Bigtable)",
+      "aws_count": 200,
+      "gcp_count": 200,
+      "aws_sha256": "ab1c0eab85ec7b23c5dc5a9a62f3ba770dc38ef80bf022ae0a2438c4bfdfe2da",
+      "gcp_sha256": "ab1c0eab85ec7b23c5dc5a9a62f3ba770dc38ef80bf022ae0a2438c4bfdfe2da",
+      "status": "PASS"
+    },
+    {
+      "store": "relational.plants (RDS vs Cloud SQL)",
+      "aws_count": 4,
+      "gcp_count": 4,
+      "aws_sha256": "a40bdc5f95f2614bb37f7a4f3dc3c88ef2ef3e5f2407a7fe5fccacf70477b031",
+      "gcp_sha256": "a40bdc5f95f2614bb37f7a4f3dc3c88ef2ef3e5f2407a7fe5fccacf70477b031",
+      "status": "PASS"
+    },
+    {
+      "store": "relational.devices (RDS vs Cloud SQL)",
+      "aws_count": 100,
+      "gcp_count": 100,
+      "aws_sha256": "28ca21a4c2732def2ab93c7180e0bdb7c113f9792c3c31d5033d1686f4b7bc5e",
+      "gcp_sha256": "28ca21a4c2732def2ab93c7180e0bdb7c113f9792c3c31d5033d1686f4b7bc5e",
+      "status": "PASS"
+    },
+    {
+      "store": "relational.maintenance_logs (RDS vs Cloud SQL)",
+      "aws_count": 200,
+      "gcp_count": 200,
+      "aws_sha256": "a3f5255173518e8f14b464da0d9fe2973988ca76ae12a28ddeb604a744d7a675",
+      "gcp_sha256": "a3f5255173518e8f14b464da0d9fe2973988ca76ae12a28ddeb604a744d7a675",
+      "status": "PASS"
+    },
+    {
+      "store": "object_storage (S3 vs Cloud Storage)",
+      "aws_count": 17,
+      "gcp_count": 17,
+      "aws_sha256": "c21ec268ea0b3d691f090853865c1e691df877d5deaf2fd4025a350a9bf584d6",
+      "gcp_sha256": "c21ec268ea0b3d691f090853865c1e691df877d5deaf2fd4025a350a9bf584d6",
+      "status": "PASS"
+    }
+  ]
+}
