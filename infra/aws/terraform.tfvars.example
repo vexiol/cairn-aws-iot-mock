@@ -1,0 +1,12 @@
+# Copy to terraform.tfvars (gitignored) or pass via TF_VAR_* environment variables.
+# NEVER commit real passwords, AWS account IDs, or personal IPs.
+
+aws_region         = "eu-west-2"
+project_prefix     = "dezoko-iot-mock"
+sensor_count       = 100
+db_name            = "iot_metadata"
+db_username        = "iot_admin"
+db_master_password = "CHANGE_ME_USE_TF_VAR"
+allowed_cidr       = "203.0.113.10/32"
+ec2_instance_type  = "t3.micro"
+rds_instance_class = "db.t3.micro"

@@ -1,0 +1,95 @@
+#!/bin/bash
+set -euo pipefail
+
+dnf install -y python3-pip
+pip3 install --no-cache-dir boto3
+
+cat <<'PYEOF' > /opt/iot_status_api.py
+import json
+import os
+from decimal import Decimal
+from http.server import BaseHTTPRequestHandler, HTTPServer
+
+import boto3
+from boto3.dynamodb.conditions import Key
+
+REGION = os.environ["AWS_REGION"]
+TABLE_NAME = os.environ["DYNAMODB_TABLE_NAME"]
+BUCKET_NAME = os.environ["S3_BUCKET_NAME"]
+
+ddb = boto3.resource("dynamodb", region_name=REGION)
+table = ddb.Table(TABLE_NAME)
+s3 = boto3.client("s3", region_name=REGION)
+
+
+class DecimalEncoder(json.JSONEncoder):
+    def default(self, obj):
+        if isinstance(obj, Decimal):
+            return int(obj) if obj % 1 == 0 else float(obj)
+        return super().default(obj)
+
+
+class Handler(BaseHTTPRequestHandler):
+    def _send_json(self, status, payload):
+        body = json.dumps(payload, cls=DecimalEncoder).encode("utf-8")
+        self.send_response(status)
+        self.send_header("Content-Type", "application/json")
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        self.wfile.write(body)
+
+    def do_GET(self):
+        if self.path == "/health":
+            self._send_json(200, {"status": "ok", "service": "dezoko-iot-status-api", "region": REGION})
+            return
+        if self.path == "/devices":
+            resp = table.scan(
+                Limit=500,
+                ProjectionExpression="sensor_id, seq_id, #st",
+                ExpressionAttributeNames={"#st": "status"},
+            )
+            items = resp.get("Items", [])
+            sensors = sorted({i["sensor_id"] for i in items})
+            s3_objs = s3.list_objects_v2(Bucket=BUCKET_NAME, MaxKeys=100).get("KeyCount", 0)
+            self._send_json(200, {
+                "table": TABLE_NAME,
+                "sampled_records": len(items),
+                "unique_sensors": len(sensors),
+                "sensors": sensors[:20],
+                "s3_object_sample_count": s3_objs,
+            })
+            return
+        if self.path.startswith("/devices/"):
+            sensor_id = self.path.split("/devices/", 1)[1].strip("/")
+            resp = table.query(
+                KeyConditionExpression=Key("sensor_id").eq(sensor_id),
+                ScanIndexForward=False,
+                Limit=10,
+            )
+            self._send_json(200, {"sensor_id": sensor_id, "records": resp.get("Items", [])})
+            return
+        self._send_json(404, {"error": "not_found"})
+
+
+if __name__ == "__main__":
+    HTTPServer(("0.0.0.0", 8080), Handler).serve_forever()
+PYEOF
+
+cat <<EOF > /etc/systemd/system/iot-status-api.service
+[Unit]
+Description=Dezoko Mock IoT Status API
+After=network-online.target
+
+[Service]
+Environment="AWS_REGION=${aws_region}"
+Environment="DYNAMODB_TABLE_NAME=${dynamodb_table_name}"
+Environment="S3_BUCKET_NAME=${s3_bucket_name}"
+ExecStart=/usr/bin/python3 /opt/iot_status_api.py
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+EOF
+
+systemctl daemon-reload
+systemctl enable --now iot-status-api.service

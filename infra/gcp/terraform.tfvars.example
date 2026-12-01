@@ -1,0 +1,12 @@
+# Copy to terraform.tfvars (gitignored) or pass via TF_VAR_* environment variables.
+# NEVER commit real GCP project IDs, passwords, or personal IPs.
+
+gcp_project_id     = "CHANGE_ME_USE_TF_VAR"
+gcp_region         = "europe-west2"
+gcp_zone           = "europe-west2-a"
+project_prefix     = "dezoko-iot-mock"
+db_name            = "iot_metadata"
+db_username        = "iot_admin"
+db_master_password = "CHANGE_ME_USE_TF_VAR"
+allowed_cidr       = "203.0.113.10/32"
+enable_bigtable    = true

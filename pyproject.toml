@@ -1,0 +1,28 @@
+[project]
+name = "cairn-aws-iot-mock"
+version = "0.1.0"
+description = "Synthetic industrial IoT AWS estate, mTLS MQTT simulator, and CAIRN Assess/Design proof harness"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+dependencies = [
+    "boto3>=1.35",
+    "google-cloud-bigtable>=2.27",
+    "google-cloud-pubsub>=2.27",
+    "google-cloud-storage>=2.18",
+    "paho-mqtt>=2.1",
+    "psycopg[binary]>=3.2",
+    "requests>=2.32",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4",
+    "ruff>=0.8",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
